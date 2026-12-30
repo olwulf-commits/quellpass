@@ -2,7 +2,7 @@
   "name": "quellpass",
   "description": "QuellPass prüft Aussagen und Quellen mit Gegenfrage und Belegakte; auf Auftrag entsteht ein Forschungsbericht.",
   "version": "0.3.3",
-  "icon": ".claude-plugin/icon.png",
+  "icon": "./assets/icon.png",
   "author": {
     "name": "Olaf Wulf"
   },
