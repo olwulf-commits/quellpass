@@ -1,6 +1,6 @@
 # Datenschutzhinweis für QuellPass
 
-Stand: 1. Oktober 2026
+Stand: 30. Dezember 2026
 
 [English version](PRIVACY.en.md)
 
@@ -18,6 +18,6 @@ Die öffentliche Fassung enthält kein Embedding-Modell und kein lokales Vektor-
 
 QuellPass richtet sich auch an Jugendliche zur Unterstützung von Recherche und Quellenprüfung. Für die Nutzung gelten die Altersvorgaben der jeweiligen KI-Anwendung und Suchdienste.
 
-Bei freiwilligen Kontaktaufnahmen oder öffentlichen GitHub-Beiträgen erhält der Herausgeber die dort mitgeteilten Informationen. Bitte veröffentlichen Sie dort keine vertraulichen Texte oder persönlichen Daten Dritter.
+Bei freiwilligen Kontaktaufnahmen oder öffentlichen GitHub-Beiträgen erhält der Herausgeber die dort mitgeteilten Informationen zur Bearbeitung des Anliegens (Rechtsgrundlage: Art. 6 Abs. 1 Buchst. f DSGVO). Sie werden gelöscht, sobald sie für die Bearbeitung und gesetzliche Pflichten nicht mehr erforderlich sind. Bitte veröffentlichen Sie keine vertraulichen Texte oder persönlichen Daten Dritter.
 
-Kontakt: olafwulf@msn.com
+Verantwortlicher und Kontakt: Olaf Wulf, Adalbert-Stifter-Straße 12, 30655 Hannover, E-Mail: hallo (AT) meine-kaffeewelt.de. Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch sowie Beschwerde bei einer Datenschutzaufsichtsbehörde (z. B. beim Landesbeauftragten für den Datenschutz Niedersachsen). Ausführliche Hinweise zur Projekt-Website stehen unter https://olwulf-commits.github.io/datenschutz.html.
